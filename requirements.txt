@@ -1,0 +1,9 @@
+pandas==3.1.2          # tablas y series de tiempo
+pyarrow==26.0.1        # leer y escribir Parquet (data/processed)
+matplotlib==3.11.2     # figuras para outputs/ e informe/
+statsmodels==0.15.0    # STL, autocorrelación, estacionariedad, ETS/SARIMA
+scikit-learn==1.9.1    # modelo con rezagos, Isolation Forest, información mutua
+pytest==9.2.0          # pruebas automáticas de las reglas de calidad
+streamlit==1.68.0      # dashboard
+plotly==7.2.0          # gráficos interactivos del dashboard
+ipykernel==7.4.0       # correr los notebooks en VS Code
