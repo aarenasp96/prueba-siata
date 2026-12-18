@@ -2,9 +2,9 @@
 
 El tablero no abre los CSV crudos (más de 200.000 filas cada uno): lee tablas
 pequeñas de outputs/tablas/. Este módulo arma las que salen de los crudos:
-las series por hora con sus banderas y los indicadores de cada día. Las
-demás salen de los notebooks 02 a 04. Todas se regeneran con
-notebooks/05_tablero.ipynb.
+las series por hora con sus banderas y los indicadores de cada día. El
+notebook 05 las guarda junto con los pronósticos; las de anomalías y
+correlaciones salen de los notebooks 03 y 04.
 """
 
 import numpy as np
