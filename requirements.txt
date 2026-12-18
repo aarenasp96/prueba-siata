@@ -7,3 +7,4 @@ pytest==9.2.0          # pruebas automáticas de las reglas de calidad
 streamlit==1.68.0      # dashboard
 plotly==7.2.0          # gráficos interactivos del dashboard
 ipykernel==7.4.0       # correr los notebooks en VS Code
+scipy==1.17.1          # prueba de Kruskal-Wallis (ciclo semanal)
