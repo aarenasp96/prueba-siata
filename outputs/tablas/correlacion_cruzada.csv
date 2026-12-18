@@ -1,0 +1,53 @@
+rezago,correlación,par
+-3,0.0287,radiación → temperatura (h)
+-2,0.2696,radiación → temperatura (h)
+-1,0.5118,radiación → temperatura (h)
+0,0.7109,radiación → temperatura (h)
+1,0.8295,radiación → temperatura (h)
+2,0.8471,radiación → temperatura (h)
+3,0.7795,radiación → temperatura (h)
+4,0.6517,radiación → temperatura (h)
+5,0.4879,radiación → temperatura (h)
+6,0.3101,radiación → temperatura (h)
+-3,0.1061,"radiación → temperatura, sin ciclo diario (h)"
+-2,0.1827,"radiación → temperatura, sin ciclo diario (h)"
+-1,0.3135,"radiación → temperatura, sin ciclo diario (h)"
+0,0.4383,"radiación → temperatura, sin ciclo diario (h)"
+1,0.4992,"radiación → temperatura, sin ciclo diario (h)"
+2,0.4615,"radiación → temperatura, sin ciclo diario (h)"
+3,0.3857,"radiación → temperatura, sin ciclo diario (h)"
+4,0.3173,"radiación → temperatura, sin ciclo diario (h)"
+5,0.2627,"radiación → temperatura, sin ciclo diario (h)"
+6,0.2181,"radiación → temperatura, sin ciclo diario (h)"
+-3,-0.0052,"lluvia 35 → temperatura, sin ciclo diario (h)"
+-2,-0.0153,"lluvia 35 → temperatura, sin ciclo diario (h)"
+-1,-0.0674,"lluvia 35 → temperatura, sin ciclo diario (h)"
+0,-0.2521,"lluvia 35 → temperatura, sin ciclo diario (h)"
+1,-0.2668,"lluvia 35 → temperatura, sin ciclo diario (h)"
+2,-0.2154,"lluvia 35 → temperatura, sin ciclo diario (h)"
+3,-0.1811,"lluvia 35 → temperatura, sin ciclo diario (h)"
+4,-0.1574,"lluvia 35 → temperatura, sin ciclo diario (h)"
+5,-0.1297,"lluvia 35 → temperatura, sin ciclo diario (h)"
+6,-0.117,"lluvia 35 → temperatura, sin ciclo diario (h)"
+-30,0.0621,lluvia 35 → nivel (min)
+-20,0.0687,lluvia 35 → nivel (min)
+-10,0.0937,lluvia 35 → nivel (min)
+0,0.1369,lluvia 35 → nivel (min)
+10,0.1444,lluvia 35 → nivel (min)
+20,0.1146,lluvia 35 → nivel (min)
+30,0.0918,lluvia 35 → nivel (min)
+40,0.0787,lluvia 35 → nivel (min)
+50,0.0697,lluvia 35 → nivel (min)
+60,0.0634,lluvia 35 → nivel (min)
+70,0.0552,lluvia 35 → nivel (min)
+80,0.0459,lluvia 35 → nivel (min)
+90,0.0398,lluvia 35 → nivel (min)
+100,0.0349,lluvia 35 → nivel (min)
+110,0.0311,lluvia 35 → nivel (min)
+120,0.0271,lluvia 35 → nivel (min)
+130,0.02,lluvia 35 → nivel (min)
+140,0.0154,lluvia 35 → nivel (min)
+150,0.009,lluvia 35 → nivel (min)
+160,0.005,lluvia 35 → nivel (min)
+170,0.0001,lluvia 35 → nivel (min)
+180,-0.0006,lluvia 35 → nivel (min)

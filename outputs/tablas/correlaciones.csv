@@ -1,0 +1,257 @@
+variable 1,variable 2,correlación,serie,medida
+temperatura,temperatura,1.0,cruda,Spearman
+humedad,temperatura,-0.911,cruda,Spearman
+presión,temperatura,-0.5218,cruda,Spearman
+viento,temperatura,0.6798,cruda,Spearman
+radiación,temperatura,0.6511,cruda,Spearman
+lluvia 367,temperatura,-0.0562,cruda,Spearman
+lluvia 35,temperatura,-0.1574,cruda,Spearman
+nivel,temperatura,0.3895,cruda,Spearman
+temperatura,humedad,-0.911,cruda,Spearman
+humedad,humedad,1.0,cruda,Spearman
+presión,humedad,0.5204,cruda,Spearman
+viento,humedad,-0.6506,cruda,Spearman
+radiación,humedad,-0.6299,cruda,Spearman
+lluvia 367,humedad,0.1285,cruda,Spearman
+lluvia 35,humedad,0.2071,cruda,Spearman
+nivel,humedad,-0.3569,cruda,Spearman
+temperatura,presión,-0.5218,cruda,Spearman
+humedad,presión,0.5204,cruda,Spearman
+presión,presión,1.0,cruda,Spearman
+viento,presión,-0.4458,cruda,Spearman
+radiación,presión,-0.1237,cruda,Spearman
+lluvia 367,presión,-0.0163,cruda,Spearman
+lluvia 35,presión,-0.0198,cruda,Spearman
+nivel,presión,-0.2483,cruda,Spearman
+temperatura,viento,0.6798,cruda,Spearman
+humedad,viento,-0.6506,cruda,Spearman
+presión,viento,-0.4458,cruda,Spearman
+viento,viento,1.0,cruda,Spearman
+radiación,viento,0.5202,cruda,Spearman
+lluvia 367,viento,0.146,cruda,Spearman
+lluvia 35,viento,0.0855,cruda,Spearman
+nivel,viento,0.3726,cruda,Spearman
+temperatura,radiación,0.6511,cruda,Spearman
+humedad,radiación,-0.6299,cruda,Spearman
+presión,radiación,-0.1237,cruda,Spearman
+viento,radiación,0.5202,cruda,Spearman
+radiación,radiación,1.0,cruda,Spearman
+lluvia 367,radiación,0.0731,cruda,Spearman
+lluvia 35,radiación,-0.0442,cruda,Spearman
+nivel,radiación,0.3785,cruda,Spearman
+temperatura,lluvia 367,-0.0562,cruda,Spearman
+humedad,lluvia 367,0.1285,cruda,Spearman
+presión,lluvia 367,-0.0163,cruda,Spearman
+viento,lluvia 367,0.146,cruda,Spearman
+radiación,lluvia 367,0.0731,cruda,Spearman
+lluvia 367,lluvia 367,1.0,cruda,Spearman
+lluvia 35,lluvia 367,0.6714,cruda,Spearman
+nivel,lluvia 367,0.1826,cruda,Spearman
+temperatura,lluvia 35,-0.1574,cruda,Spearman
+humedad,lluvia 35,0.2071,cruda,Spearman
+presión,lluvia 35,-0.0198,cruda,Spearman
+viento,lluvia 35,0.0855,cruda,Spearman
+radiación,lluvia 35,-0.0442,cruda,Spearman
+lluvia 367,lluvia 35,0.6714,cruda,Spearman
+lluvia 35,lluvia 35,1.0,cruda,Spearman
+nivel,lluvia 35,0.1784,cruda,Spearman
+temperatura,nivel,0.3895,cruda,Spearman
+humedad,nivel,-0.3569,cruda,Spearman
+presión,nivel,-0.2483,cruda,Spearman
+viento,nivel,0.3726,cruda,Spearman
+radiación,nivel,0.3785,cruda,Spearman
+lluvia 367,nivel,0.1826,cruda,Spearman
+lluvia 35,nivel,0.1784,cruda,Spearman
+nivel,nivel,1.0,cruda,Spearman
+temperatura,temperatura,1.0,cruda,Pearson
+humedad,temperatura,-0.9517,cruda,Pearson
+presión,temperatura,-0.6146,cruda,Pearson
+viento,temperatura,0.6638,cruda,Pearson
+radiación,temperatura,0.7109,cruda,Pearson
+lluvia 367,temperatura,-0.0939,cruda,Pearson
+lluvia 35,temperatura,-0.0851,cruda,Pearson
+nivel,temperatura,0.4148,cruda,Pearson
+temperatura,humedad,-0.9517,cruda,Pearson
+humedad,humedad,1.0,cruda,Pearson
+presión,humedad,0.6108,cruda,Pearson
+viento,humedad,-0.653,cruda,Pearson
+radiación,humedad,-0.6773,cruda,Pearson
+lluvia 367,humedad,0.1026,cruda,Pearson
+lluvia 35,humedad,0.0929,cruda,Pearson
+nivel,humedad,-0.3921,cruda,Pearson
+temperatura,presión,-0.6146,cruda,Pearson
+humedad,presión,0.6108,cruda,Pearson
+presión,presión,1.0,cruda,Pearson
+viento,presión,-0.491,cruda,Pearson
+radiación,presión,-0.1329,cruda,Pearson
+lluvia 367,presión,-0.0189,cruda,Pearson
+lluvia 35,presión,-0.011,cruda,Pearson
+nivel,presión,-0.2578,cruda,Pearson
+temperatura,viento,0.6638,cruda,Pearson
+humedad,viento,-0.653,cruda,Pearson
+presión,viento,-0.491,cruda,Pearson
+viento,viento,1.0,cruda,Pearson
+radiación,viento,0.4952,cruda,Pearson
+lluvia 367,viento,0.2209,cruda,Pearson
+lluvia 35,viento,0.2088,cruda,Pearson
+nivel,viento,0.3746,cruda,Pearson
+temperatura,radiación,0.7109,cruda,Pearson
+humedad,radiación,-0.6773,cruda,Pearson
+presión,radiación,-0.1329,cruda,Pearson
+viento,radiación,0.4952,cruda,Pearson
+radiación,radiación,1.0,cruda,Pearson
+lluvia 367,radiación,-0.05,cruda,Pearson
+lluvia 35,radiación,-0.0416,cruda,Pearson
+nivel,radiación,0.353,cruda,Pearson
+temperatura,lluvia 367,-0.0939,cruda,Pearson
+humedad,lluvia 367,0.1026,cruda,Pearson
+presión,lluvia 367,-0.0189,cruda,Pearson
+viento,lluvia 367,0.2209,cruda,Pearson
+radiación,lluvia 367,-0.05,cruda,Pearson
+lluvia 367,lluvia 367,1.0,cruda,Pearson
+lluvia 35,lluvia 367,0.9875,cruda,Pearson
+nivel,lluvia 367,0.1557,cruda,Pearson
+temperatura,lluvia 35,-0.0851,cruda,Pearson
+humedad,lluvia 35,0.0929,cruda,Pearson
+presión,lluvia 35,-0.011,cruda,Pearson
+viento,lluvia 35,0.2088,cruda,Pearson
+radiación,lluvia 35,-0.0416,cruda,Pearson
+lluvia 367,lluvia 35,0.9875,cruda,Pearson
+lluvia 35,lluvia 35,1.0,cruda,Pearson
+nivel,lluvia 35,0.1448,cruda,Pearson
+temperatura,nivel,0.4148,cruda,Pearson
+humedad,nivel,-0.3921,cruda,Pearson
+presión,nivel,-0.2578,cruda,Pearson
+viento,nivel,0.3746,cruda,Pearson
+radiación,nivel,0.353,cruda,Pearson
+lluvia 367,nivel,0.1557,cruda,Pearson
+lluvia 35,nivel,0.1448,cruda,Pearson
+nivel,nivel,1.0,cruda,Pearson
+temperatura,temperatura,1.0,sin ciclo diario,Pearson
+humedad,temperatura,-0.863,sin ciclo diario,Pearson
+presión,temperatura,-0.6147,sin ciclo diario,Pearson
+viento,temperatura,0.2485,sin ciclo diario,Pearson
+radiación,temperatura,0.4383,sin ciclo diario,Pearson
+lluvia 367,temperatura,-0.2801,sin ciclo diario,Pearson
+lluvia 35,temperatura,-0.2521,sin ciclo diario,Pearson
+nivel,temperatura,0.1548,sin ciclo diario,Pearson
+temperatura,humedad,-0.863,sin ciclo diario,Pearson
+humedad,humedad,1.0,sin ciclo diario,Pearson
+presión,humedad,0.5642,sin ciclo diario,Pearson
+viento,humedad,-0.2688,sin ciclo diario,Pearson
+radiación,humedad,-0.4239,sin ciclo diario,Pearson
+lluvia 367,humedad,0.2526,sin ciclo diario,Pearson
+lluvia 35,humedad,0.2269,sin ciclo diario,Pearson
+nivel,humedad,-0.1349,sin ciclo diario,Pearson
+temperatura,presión,-0.6147,sin ciclo diario,Pearson
+humedad,presión,0.5642,sin ciclo diario,Pearson
+presión,presión,1.0,sin ciclo diario,Pearson
+viento,presión,-0.2524,sin ciclo diario,Pearson
+radiación,presión,-0.2261,sin ciclo diario,Pearson
+lluvia 367,presión,0.0944,sin ciclo diario,Pearson
+lluvia 35,presión,0.0835,sin ciclo diario,Pearson
+nivel,presión,-0.0775,sin ciclo diario,Pearson
+temperatura,viento,0.2485,sin ciclo diario,Pearson
+humedad,viento,-0.2688,sin ciclo diario,Pearson
+presión,viento,-0.2524,sin ciclo diario,Pearson
+viento,viento,1.0,sin ciclo diario,Pearson
+radiación,viento,0.1291,sin ciclo diario,Pearson
+lluvia 367,viento,0.2382,sin ciclo diario,Pearson
+lluvia 35,viento,0.2284,sin ciclo diario,Pearson
+nivel,viento,0.1569,sin ciclo diario,Pearson
+temperatura,radiación,0.4383,sin ciclo diario,Pearson
+humedad,radiación,-0.4239,sin ciclo diario,Pearson
+presión,radiación,-0.2261,sin ciclo diario,Pearson
+viento,radiación,0.1291,sin ciclo diario,Pearson
+radiación,radiación,1.0,sin ciclo diario,Pearson
+lluvia 367,radiación,-0.1266,sin ciclo diario,Pearson
+lluvia 35,radiación,-0.1155,sin ciclo diario,Pearson
+nivel,radiación,0.139,sin ciclo diario,Pearson
+temperatura,lluvia 367,-0.2801,sin ciclo diario,Pearson
+humedad,lluvia 367,0.2526,sin ciclo diario,Pearson
+presión,lluvia 367,0.0944,sin ciclo diario,Pearson
+viento,lluvia 367,0.2382,sin ciclo diario,Pearson
+radiación,lluvia 367,-0.1266,sin ciclo diario,Pearson
+lluvia 367,lluvia 367,1.0,sin ciclo diario,Pearson
+lluvia 35,lluvia 367,0.9876,sin ciclo diario,Pearson
+nivel,lluvia 367,0.1411,sin ciclo diario,Pearson
+temperatura,lluvia 35,-0.2521,sin ciclo diario,Pearson
+humedad,lluvia 35,0.2269,sin ciclo diario,Pearson
+presión,lluvia 35,0.0835,sin ciclo diario,Pearson
+viento,lluvia 35,0.2284,sin ciclo diario,Pearson
+radiación,lluvia 35,-0.1155,sin ciclo diario,Pearson
+lluvia 367,lluvia 35,0.9876,sin ciclo diario,Pearson
+lluvia 35,lluvia 35,1.0,sin ciclo diario,Pearson
+nivel,lluvia 35,0.132,sin ciclo diario,Pearson
+temperatura,nivel,0.1548,sin ciclo diario,Pearson
+humedad,nivel,-0.1349,sin ciclo diario,Pearson
+presión,nivel,-0.0775,sin ciclo diario,Pearson
+viento,nivel,0.1569,sin ciclo diario,Pearson
+radiación,nivel,0.139,sin ciclo diario,Pearson
+lluvia 367,nivel,0.1411,sin ciclo diario,Pearson
+lluvia 35,nivel,0.132,sin ciclo diario,Pearson
+nivel,nivel,1.0,sin ciclo diario,Pearson
+temperatura,temperatura,1.0,diferencia de 24 h,Pearson
+humedad,temperatura,-0.8555,diferencia de 24 h,Pearson
+presión,temperatura,-0.6495,diferencia de 24 h,Pearson
+viento,temperatura,0.207,diferencia de 24 h,Pearson
+radiación,temperatura,0.4384,diferencia de 24 h,Pearson
+lluvia 367,temperatura,-0.2554,diferencia de 24 h,Pearson
+lluvia 35,temperatura,-0.2305,diferencia de 24 h,Pearson
+nivel,temperatura,0.1475,diferencia de 24 h,Pearson
+temperatura,humedad,-0.8555,diferencia de 24 h,Pearson
+humedad,humedad,1.0,diferencia de 24 h,Pearson
+presión,humedad,0.6065,diferencia de 24 h,Pearson
+viento,humedad,-0.1971,diferencia de 24 h,Pearson
+radiación,humedad,-0.4261,diferencia de 24 h,Pearson
+lluvia 367,humedad,0.2319,diferencia de 24 h,Pearson
+lluvia 35,humedad,0.2082,diferencia de 24 h,Pearson
+nivel,humedad,-0.1419,diferencia de 24 h,Pearson
+temperatura,presión,-0.6495,diferencia de 24 h,Pearson
+humedad,presión,0.6065,diferencia de 24 h,Pearson
+presión,presión,1.0,diferencia de 24 h,Pearson
+viento,presión,-0.267,diferencia de 24 h,Pearson
+radiación,presión,-0.2721,diferencia de 24 h,Pearson
+lluvia 367,presión,0.0821,diferencia de 24 h,Pearson
+lluvia 35,presión,0.0743,diferencia de 24 h,Pearson
+nivel,presión,-0.1079,diferencia de 24 h,Pearson
+temperatura,viento,0.207,diferencia de 24 h,Pearson
+humedad,viento,-0.1971,diferencia de 24 h,Pearson
+presión,viento,-0.267,diferencia de 24 h,Pearson
+viento,viento,1.0,diferencia de 24 h,Pearson
+radiación,viento,0.1137,diferencia de 24 h,Pearson
+lluvia 367,viento,0.2721,diferencia de 24 h,Pearson
+lluvia 35,viento,0.2601,diferencia de 24 h,Pearson
+nivel,viento,0.1415,diferencia de 24 h,Pearson
+temperatura,radiación,0.4384,diferencia de 24 h,Pearson
+humedad,radiación,-0.4261,diferencia de 24 h,Pearson
+presión,radiación,-0.2721,diferencia de 24 h,Pearson
+viento,radiación,0.1137,diferencia de 24 h,Pearson
+radiación,radiación,1.0,diferencia de 24 h,Pearson
+lluvia 367,radiación,-0.1091,diferencia de 24 h,Pearson
+lluvia 35,radiación,-0.1006,diferencia de 24 h,Pearson
+nivel,radiación,0.1145,diferencia de 24 h,Pearson
+temperatura,lluvia 367,-0.2554,diferencia de 24 h,Pearson
+humedad,lluvia 367,0.2319,diferencia de 24 h,Pearson
+presión,lluvia 367,0.0821,diferencia de 24 h,Pearson
+viento,lluvia 367,0.2721,diferencia de 24 h,Pearson
+radiación,lluvia 367,-0.1091,diferencia de 24 h,Pearson
+lluvia 367,lluvia 367,1.0,diferencia de 24 h,Pearson
+lluvia 35,lluvia 367,0.988,diferencia de 24 h,Pearson
+nivel,lluvia 367,0.1622,diferencia de 24 h,Pearson
+temperatura,lluvia 35,-0.2305,diferencia de 24 h,Pearson
+humedad,lluvia 35,0.2082,diferencia de 24 h,Pearson
+presión,lluvia 35,0.0743,diferencia de 24 h,Pearson
+viento,lluvia 35,0.2601,diferencia de 24 h,Pearson
+radiación,lluvia 35,-0.1006,diferencia de 24 h,Pearson
+lluvia 367,lluvia 35,0.988,diferencia de 24 h,Pearson
+lluvia 35,lluvia 35,1.0,diferencia de 24 h,Pearson
+nivel,lluvia 35,0.1512,diferencia de 24 h,Pearson
+temperatura,nivel,0.1475,diferencia de 24 h,Pearson
+humedad,nivel,-0.1419,diferencia de 24 h,Pearson
+presión,nivel,-0.1079,diferencia de 24 h,Pearson
+viento,nivel,0.1415,diferencia de 24 h,Pearson
+radiación,nivel,0.1145,diferencia de 24 h,Pearson
+lluvia 367,nivel,0.1622,diferencia de 24 h,Pearson
+lluvia 35,nivel,0.1512,diferencia de 24 h,Pearson
+nivel,nivel,1.0,diferencia de 24 h,Pearson
