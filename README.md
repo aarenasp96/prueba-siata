@@ -25,13 +25,9 @@ Solución de la prueba técnica para Profesional en Ciencia de Datos (calidad de
 
 ### Salud de la red
 
-![Salud de la red en el tablero](informe/img/tablero_salud.png)
-
 El tablero (Tarea F, se abre con un solo comando) resume cada estación y variable con tres indicadores: completitud (¿llegaron los datos?), validez (¿pasan las reglas de calidad?) y conformidad temporal (¿llegaron con la hora bien puesta?). En todo el periodo, 11 de las 12 series están en verde en los tres; la excepción es la validez del nivel (89,7 %). El calendario muestra qué días falló cada una.
 
 ### ¿Se puede pronosticar?
-
-![Pronóstico de la temperatura con su rango del 80 % en el tablero](informe/img/tablero_pronostico.png)
 
 Cada día de marzo y abril se pronosticaron las 24 horas siguientes solo con lo que se sabía hasta la medianoche anterior, como si el modelo estuviera en operación:
 
@@ -43,6 +39,15 @@ Cada día de marzo y abril se pronosticaron las 24 horas siguientes solo con lo 
 | Lluvia del día | probabilidad de que llueva | apenas mejor que el promedio de los días anteriores |
 
 Cada pronóstico trae un rango que debería contener el valor real 8 de cada 10 veces; en la práctica lo contuvo entre 7 y 9 de cada 10.
+
+### El tablero
+
+<p>
+  <img src="informe/img/tablero_salud.png" alt="Salud de la red en el tablero" width="49%">
+  <img src="informe/img/tablero_pronostico.png" alt="Pronóstico de la temperatura con su rango del 80 % en el tablero" width="49%">
+</p>
+
+*A la izquierda, la salud de la red: el semáforo y el calendario de cada serie. A la derecha, el pronóstico de la temperatura a 24 horas, con su rango del 80 %.*
 
 ### Siguientes pasos
 
